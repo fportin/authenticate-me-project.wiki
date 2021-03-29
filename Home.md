@@ -1,1 +1,1 @@
-Welcome to the funfinder-project wiki!
+Welcome to the funfinder wiki! Whether you are looking for a travel destination with your friends and family, or a get-away for your much deserved break, FunFinder is there for you. Funfinder is a yelp clone but instead of Business Listings, they are vacation spots listings.
